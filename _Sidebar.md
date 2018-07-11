@@ -1,3 +1,3 @@
-Start Here
-[Home](http://github.com/aaadonai/NewsReader/wiki)
-Documents
+# Start Here
+* [Home](http://github.com/aaadonai/NewsReader/wiki)
+# Documents
